@@ -1,25 +1,5 @@
 const cars = [
           {
-            "title": "2019 kia forte",
-            "cash": "$6.000",
-            "down": "$2.000",
-            "financing": "$11.500",
-            "mileage": "88,702 ",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/2019 kia forte (1).webp",
-                "imagenes/Sedan/2019 kia forte (2).webp",
-                "imagenes/Sedan/2019 kia forte (3).webp",
-                "imagenes/Sedan/2019 kia forte (4).webp",
-                "imagenes/Sedan/2019 kia forte (5).webp",
-                "imagenes/Sedan/2019 kia forte (6).webp",
-                "imagenes/Sedan/2019 kia forte (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-          {
             "title": "2020 Mitsubishi outlander",
             "cash": "$10.000",
             "down": "$3.000$",
@@ -279,26 +259,6 @@ const cars = [
              bankInventory: false
         },
           {
-            "title": "2013 Toyota corolla Le",
-            "cash": "$6.000",
-            "down": "$1.700",
-            "financing": "$10.500",
-            "mileage": "136.000",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/2013 Toyota corolla Le (1).webp",
-                "imagenes/Sedan/2013 Toyota corolla Le (2).webp",
-                "imagenes/Sedan/2013 Toyota corolla Le (3).webp",
-                "imagenes/Sedan/2013 Toyota corolla Le (4).webp",
-                "imagenes/Sedan/2013 Toyota corolla Le (5).webp",
-                "imagenes/Sedan/2013 Toyota corolla Le (6).webp",
-                "imagenes/Sedan/2013 Toyota corolla Le (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-          {
             "title": "2021 Toyota Camry LE",
             "cash": "$12.500",
             "down": "$3.500",
@@ -314,26 +274,6 @@ const cars = [
                 "imagenes/Sedan/2021 Toyota Camry LE (5).webp",
                 "imagenes/Sedan/2021 Toyota Camry LE (6).webp",
                 "imagenes/Sedan/2021 Toyota Camry LE (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-          {
-            "title": "2014 Toyota corolla S",
-            "cash": "$8.500",
-            "down": "$2.000",
-            "financing": "$13.000",
-            "mileage": "150,131",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/2014 Toyota corolla S (1).webp",
-                "imagenes/Sedan/2014 Toyota corolla S (2).webp",
-                "imagenes/Sedan/2014 Toyota corolla S (3).webp",
-                "imagenes/Sedan/2014 Toyota corolla S (4).webp",
-                "imagenes/Sedan/2014 Toyota corolla S (5).webp",
-                "imagenes/Sedan/2014 Toyota corolla S (6).webp",
-                "imagenes/Sedan/2014 Toyota corolla S (7).webp",
             ],
              Rented: false,
              bankInventory: false
@@ -354,26 +294,6 @@ const cars = [
                 "imagenes/Suv/Honda cr-v 2005 (5).webp",
                 "imagenes/Suv/Honda cr-v 2005 (6).webp",
                 "imagenes/Suv/Honda cr-v 2005 (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-         {
-            "title": "Mercedes benz gla 2017",
-            "cash": "$8.500",
-            "down": "$2.500",
-            "financing": "$13,500",
-            "mileage": "82,560",
-            "make": "Suv",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Suv/Mercedes benz gla 2017 (1).webp",
-                "imagenes/Suv/Mercedes benz gla 2017 (2).webp",
-                "imagenes/Suv/Mercedes benz gla 2017 (3).webp",
-                "imagenes/Suv/Mercedes benz gla 2017 (4).webp",
-                "imagenes/Suv/Mercedes benz gla 2017 (5).webp",
-                "imagenes/Suv/Mercedes benz gla 2017 (6).webp",
-                "imagenes/Suv/Mercedes benz gla 2017 (7).webp",
             ],
              Rented: false,
              bankInventory: false
@@ -452,26 +372,6 @@ const cars = [
                 "imagenes/Sedan/2023 Toyota Corolla SE (4).webp",
                 "imagenes/Sedan/2023 Toyota Corolla SE (5).webp",
                 "imagenes/Sedan/2023 Toyota Corolla SE (6).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-          {
-            "title": "Toyota Corolla 2022",
-            "cash": "$10.500",
-            "down": "$3.000",
-            "financing": "$17.000",
-            "mileage": "178,000",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/Toyota Corolla 2022 (1).webp",
-                "imagenes/Sedan/Toyota Corolla 2022 (2).webp",
-                "imagenes/Sedan/Toyota Corolla 2022 (3).webp",
-                "imagenes/Sedan/Toyota Corolla 2022 (4).webp",
-                "imagenes/Sedan/Toyota Corolla 2022 (5).webp",
-                "imagenes/Sedan/Toyota Corolla 2022 (6).webp",
-                "imagenes/Sedan/Toyota Corolla 2022 (7).webp",
             ],
              Rented: false,
              bankInventory: false
