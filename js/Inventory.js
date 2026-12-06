@@ -337,6 +337,27 @@ const cars = [
             ],
              Rented: false
         },
+        {
+            "title": "2017 Toyota Siena",
+            "cash": "$12.500",
+            "down": "$4.000$",
+            "financing": "$19,500",
+            "mileage": "137,659",
+            "make": "Suv",
+            "description": "Clean Title",
+            "images": [
+                "imagenes/Suv/2017 Toyota Siena (3).webp",
+                "imagenes/Suv/2017 Toyota Siena (1).webp",
+                "imagenes/Suv/2017 Toyota Siena (2).webp",
+                "imagenes/Suv/2017 Toyota Siena (4).webp",
+                "imagenes/Suv/2017 Toyota Siena (5).webp",
+                "imagenes/Suv/2017 Toyota Siena (6).webp",
+                "imagenes/Suv/2017 Toyota Siena (7).webp",
+                "imagenes/Suv/2017 Toyota Siena (8).webp",
+                "imagenes/Suv/2017 Toyota Siena (9).webp",
+            ],
+             Rented: false
+        },
           {
             "title": "2012 Toyota corolla",
             "cash": "$6.500",
@@ -392,6 +413,26 @@ const cars = [
                 "imagenes/Sedan/Toyota Corolla 2019 (5).webp",
                 "imagenes/Sedan/Toyota Corolla 2019 (6).webp",
                 "imagenes/Sedan/Toyota Corolla 2019 (7).webp",
+            ],
+             Rented: false,
+             bankInventory: false
+        },
+          {
+            "title": "Ford Taurus 2019",
+            "cash": "$6.500",
+            "down": "$1.500",
+            "financing": "$10.500",
+            "mileage": "70,953",
+            "make": "Sedan",
+            "description": "Clean Title",
+            "images": [
+                "imagenes/Sedan/Ford Taurus 2019 (1).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (2).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (3).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (4).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (5).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (6).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (7).webp",
             ],
              Rented: false,
              bankInventory: false
