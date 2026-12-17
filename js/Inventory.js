@@ -1,24 +1,5 @@
 const cars = [
           {
-            "title": "2020 Mitsubishi outlander",
-            "cash": "$10.000",
-            "down": "$3.000$",
-            "financing": "$16,500",
-            "mileage": "87,973",
-            "make": "Suv",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Suv/2020 Mitsubishi outlander (1).webp",
-                "imagenes/Suv/2020 Mitsubishi outlander (2).webp",
-                "imagenes/Suv/2020 Mitsubishi outlander (3).webp",
-                "imagenes/Suv/2020 Mitsubishi outlander (4).webp",
-                "imagenes/Suv/2020 Mitsubishi outlander (5).webp",
-                "imagenes/Suv/2020 Mitsubishi outlander (6).webp",
-                "imagenes/Suv/2020 Mitsubishi outlander (7).webp",
-            ],
-             Rented: false
-        },
-          {
             "title": "2013 Toyota higlander",
             "cash": "$7.000",
             "down": "$2.500$",
@@ -159,26 +140,6 @@ const cars = [
              Rented: false,
              bankInventory: false
         },
-        {
-            "title": "2013 Subaru Forester X PREMIUM",
-            "cash": "$5.500",
-            "down": "$2.000",
-            "financing": "$11,500",
-            "mileage": "137,429",
-            "make": "Suv",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Suv/2013 Subaru Forester X PREMIUM (5).webp",
-                "imagenes/Suv/2013 Subaru Forester X PREMIUM (1).webp",
-                "imagenes/Suv/2013 Subaru Forester X PREMIUM (2).webp",
-                "imagenes/Suv/2013 Subaru Forester X PREMIUM (3).webp",
-                "imagenes/Suv/2013 Subaru Forester X PREMIUM (4).webp",
-                "imagenes/Suv/2013 Subaru Forester X PREMIUM (6).webp",
-                "imagenes/Suv/2013 Subaru Forester X PREMIUM (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
           {
             "title": "Toyota camrry 2009",
             "cash": "$5.500",
@@ -194,26 +155,6 @@ const cars = [
                 "imagenes/Sedan/Toyota camrry 2009 (4).webp",
                 "imagenes/Sedan/Toyota camrry 2009 (5).webp",
                 "imagenes/Sedan/Toyota camrry 2009 (6).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-          {
-            "title": "Toyota Corolla 2017 SE",
-            "cash": "$9.500",
-            "down": "$2.500",
-            "financing": "$15.000",
-            "mileage": "117.819",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/Toyota Corolla 2017 SE (1).webp",
-                "imagenes/Sedan/Toyota Corolla 2017 SE (2).webp",
-                "imagenes/Sedan/Toyota Corolla 2017 SE (3).webp",
-                "imagenes/Sedan/Toyota Corolla 2017 SE (4).webp",
-                "imagenes/Sedan/Toyota Corolla 2017 SE (5).webp",
-                "imagenes/Sedan/Toyota Corolla 2017 SE (6).webp",
-                "imagenes/Sedan/Toyota Corolla 2017 SE (7).webp",
             ],
              Rented: false,
              bankInventory: false
@@ -258,26 +199,6 @@ const cars = [
              Rented: false,
              bankInventory: false
         },
-          {
-            "title": "2021 Toyota Camry LE",
-            "cash": "$12.500",
-            "down": "$3.500",
-            "financing": "$18.000",
-            "mileage": "136.508",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/2021 Toyota Camry LE (1).webp",
-                "imagenes/Sedan/2021 Toyota Camry LE (2).webp",
-                "imagenes/Sedan/2021 Toyota Camry LE (3).webp",
-                "imagenes/Sedan/2021 Toyota Camry LE (4).webp",
-                "imagenes/Sedan/2021 Toyota Camry LE (5).webp",
-                "imagenes/Sedan/2021 Toyota Camry LE (6).webp",
-                "imagenes/Sedan/2021 Toyota Camry LE (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
          {
             "title": "Honda cr-v 2005",
             "cash": "$6.000",
@@ -294,26 +215,6 @@ const cars = [
                 "imagenes/Suv/Honda cr-v 2005 (5).webp",
                 "imagenes/Suv/Honda cr-v 2005 (6).webp",
                 "imagenes/Suv/Honda cr-v 2005 (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-         {
-            "title": "2021 Toyota Corolla",
-            "cash": "$11.000",
-            "down": "$3.000",
-            "financing": "$17.000",
-            "mileage": "116,792",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/2021 Toyota Corolla 1 (5).webp",
-                "imagenes/Sedan/2021 Toyota Corolla 1 (1).webp",
-                "imagenes/Sedan/2021 Toyota Corolla 1 (2).webp",
-                "imagenes/Sedan/2021 Toyota Corolla 1 (3).webp",
-                "imagenes/Sedan/2021 Toyota Corolla 1 (4).webp",
-                "imagenes/Sedan/2021 Toyota Corolla 1 (6).webp",
-                "imagenes/Sedan/2021 Toyota Corolla 1 (7).webp",
             ],
              Rented: false,
              bankInventory: false
