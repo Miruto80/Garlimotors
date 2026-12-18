@@ -319,26 +319,6 @@ const cars = [
              bankInventory: false
         },
           {
-            "title": "2021 Toyota Corolla",
-            "cash": "$11.000",
-            "down": "$3.000",
-            "financing": "$17.000",
-            "mileage": "116,011",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/2021 Toyota Corolla (1).webp",
-                "imagenes/Sedan/2021 Toyota Corolla (2).webp",
-                "imagenes/Sedan/2021 Toyota Corolla (3).webp",
-                "imagenes/Sedan/2021 Toyota Corolla (4).webp",
-                "imagenes/Sedan/2021 Toyota Corolla (5).webp",
-                "imagenes/Sedan/2021 Toyota Corolla (6).webp",
-                "imagenes/Sedan/2021 Toyota Corolla (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-          {
             "title": "Toyota Corolla 2010",
             "cash": "$7.000",
             "down": "$2.000",
@@ -354,27 +334,6 @@ const cars = [
                 "imagenes/Sedan/Toyota Corolla 2010 (5).webp",
                 "imagenes/Sedan/Toyota Corolla 2010 (6).webp",
                 "imagenes/Sedan/Toyota Corolla 2010 (7).webp",
-            ],
-             Rented: false,
-             bankInventory: false
-        },
-          {
-            "title": "Toyota Camry 2017",
-            "cash": "$8.000",
-            "down": "$2.000",
-            "financing": "$13.500",
-            "mileage": "172,722",
-            "make": "Sedan",
-            "description": "Clean Title",
-            "images": [
-                "imagenes/Sedan/Toyota camrry 2017 (1).webp",
-                "imagenes/Sedan/Toyota camrry 2017 (2).webp",
-                "imagenes/Sedan/Toyota camrry 2017 (3).webp",
-                "imagenes/Sedan/Toyota camrry 2017 (4).webp",
-                "imagenes/Sedan/Toyota camrry 2017 (5).webp",
-                "imagenes/Sedan/Toyota camrry 2017 (6).webp",
-                "imagenes/Sedan/Toyota camrry 2017 (7).webp",
-                "imagenes/Sedan/Toyota camrry 2017 (8).webp",
             ],
              Rented: false,
              bankInventory: false
