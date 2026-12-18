@@ -357,6 +357,45 @@ const cars = [
             ],
              Rented: false
         },
+         {
+            "title": "Toyota Corolla 2010",
+            "cash": "$5.500",
+            "down": "$1.500",
+            "financing": "$8.500",
+            "mileage": "112,501",
+            "make": "Sedan",
+            "description": "Clean Title",
+            "images": [
+                "imagenes/Sedan/Toyota Corolla 2010 (1).webp",
+                "imagenes/Sedan/Toyota Corolla 2010 (2).webp",
+                "imagenes/Sedan/Toyota Corolla 2010 (3).webp",
+                "imagenes/Sedan/Toyota Corolla 2010 (4).webp",
+                "imagenes/Sedan/Toyota Corolla 2010 (5).webp",
+                "imagenes/Sedan/Toyota Corolla 2010 (6).webp",
+            ],
+             Rented: false,
+             bankInventory: false
+        },
+         {
+            "title": "Ford Taurus 2019",
+            "cash": "$6.500",
+            "down": "$1.500",
+            "financing": "$10.500",
+            "mileage": "70,953",
+            "make": "Sedan",
+            "description": "Clean Title",
+            "images": [
+                "imagenes/Sedan/Ford Taurus 2019 (1).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (2).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (3).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (4).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (5).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (6).webp",
+                "imagenes/Sedan/Ford Taurus 2019 (7).webp",
+            ],
+             Rented: false,
+             bankInventory: false
+        },
 ];
 
 const itemsPerPage = 12;
