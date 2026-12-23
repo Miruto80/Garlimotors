@@ -396,6 +396,66 @@ const cars = [
              Rented: false,
              bankInventory: false
         },
+         {
+            "title": "2018 Toyota Corolla LE",
+            "cash": "$7.500",
+            "down": "$2.000",
+            "financing": "$13.000",
+            "mileage": "201,246",
+            "make": "Sedan",
+            "description": "Clean Title",
+            "images": [
+                "imagenes/Sedan/2018 Toyota Corolla LE (3).webp",
+                "imagenes/Sedan/2018 Toyota Corolla LE (1).webp",
+                "imagenes/Sedan/2018 Toyota Corolla LE (2).webp",
+                "imagenes/Sedan/2018 Toyota Corolla LE (4).webp",
+                "imagenes/Sedan/2018 Toyota Corolla LE (5).webp",
+                "imagenes/Sedan/2018 Toyota Corolla LE (6).webp",
+                "imagenes/Sedan/2018 Toyota Corolla LE (7).webp",
+            ],
+             Rented: false,
+             bankInventory: false
+        },
+         {
+            "title": "2017 Chevrolet Express 3500 LT",
+            "cash": "$15.500",
+            "down": "$6.000",
+            "financing": "$22.500",
+            "mileage": "63,000",
+            "make": "Sedan",
+            "description": "Clean Title",
+            "images": [
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (1).webp",
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (2).webp",
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (3).webp",
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (4).webp",
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (5).webp",
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (6).webp",
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (7).webp",
+                "imagenes/Sedan/2017 Chevrolet Express 3500 LT (8).webp",
+            ],
+             Rented: false,
+             bankInventory: false
+        },
+         {     
+            "title": "2013 Mitsubishi outlander ES",
+            "cash": "$7.000",
+            "down": "$2.000$",
+            "financing": "$12,000",
+            "mileage": "57,350",
+            "make": "Suv",
+            "description": "Clean Title",
+            "images": [
+                "imagenes/Suv/2013 Mitsubishi outlander ES (1).webp",
+                "imagenes/Suv/2013 Mitsubishi outlander ES (2).webp",
+                "imagenes/Suv/2013 Mitsubishi outlander ES (3).webp",
+                "imagenes/Suv/2013 Mitsubishi outlander ES (4).webp",
+                "imagenes/Suv/2013 Mitsubishi outlander ES (5).webp",
+                "imagenes/Suv/2013 Mitsubishi outlander ES (6).webp",
+                "imagenes/Suv/2013 Mitsubishi outlander ES (7).webp",
+            ],
+             Rented: false
+        },
 ];
 
 const itemsPerPage = 12;
